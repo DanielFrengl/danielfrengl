@@ -3,9 +3,7 @@
 
 - 🔭 I’m currently working on **Polysouls Wiki**, **Co-founded website designing company Wrapujto.cz**
 
-- 🌱 I’m currently learning **React, Next.js, Typescript, TailwindCSS**
-
-- 📫 How to reach me **daniel.frengl@gmail.com**
+- 📫 How to reach me **frengl@wrapujto.cz**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
